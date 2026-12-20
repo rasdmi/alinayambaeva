@@ -1,0 +1,242 @@
+{
+  "mirror-context": {
+    "file": "mirror-context.jpeg",
+    "pixels": [
+      2731,
+      4096
+    ],
+    "source": "Original embedded image, PDF 8, object 430"
+  },
+  "mirror-color": {
+    "file": "mirror-color.jpeg",
+    "pixels": [
+      4096,
+      2731
+    ],
+    "source": "Original embedded image, PDF 8, object 454"
+  },
+  "dress-photo": {
+    "file": "dress-photo.jpeg",
+    "pixels": [
+      4096,
+      2731
+    ],
+    "source": "Original embedded image, PDF 9, object 356"
+  },
+  "dress-alt4": {
+    "file": "dress-alt4.jpeg",
+    "pixels": [
+      4096,
+      3882
+    ],
+    "source": "Original embedded image, PDF 7, object 880"
+  },
+  "dress-alt3": {
+    "file": "dress-alt3.jpeg",
+    "pixels": [
+      2731,
+      4096
+    ],
+    "source": "Original embedded image, PDF 9, object 360"
+  },
+  "changing-detail": {
+    "file": "changing-detail.jpeg",
+    "pixels": [
+      4096,
+      2731
+    ],
+    "source": "Original embedded image, PDF 7, object 900"
+  },
+  "unnoticeable-detail": {
+    "file": "unnoticeable-detail.jpeg",
+    "pixels": [
+      4096,
+      3072
+    ],
+    "source": "Original embedded image, PDF 7, object 862"
+  },
+  "diary-detail": {
+    "file": "diary-detail.jpeg",
+    "pixels": [
+      4096,
+      2731
+    ],
+    "source": "Original embedded image, PDF 7, object 908"
+  },
+  "unharmed-detail": {
+    "file": "unharmed-detail.jpeg",
+    "pixels": [
+      1064,
+      1892
+    ],
+    "source": "Original embedded image, PDF 7, object 838"
+  },
+  "honey-detail": {
+    "file": "honey-detail.jpeg",
+    "pixels": [
+      768,
+      1024
+    ],
+    "source": "Original embedded image, PDF 7, object 866"
+  },
+  "sopping-detail": {
+    "file": "sopping-detail.jpeg",
+    "pixels": [
+      2096,
+      1179
+    ],
+    "source": "Original embedded image, PDF 7, object 856"
+  },
+  "mirror-photo": {
+    "file": "mirror-photo.png",
+    "pixels": [
+      1315,
+      643
+    ],
+    "source": "Lossless crop of original PNG design board, native pixels"
+  },
+  "mirror-room": {
+    "file": "mirror-room.png",
+    "pixels": [
+      430,
+      643
+    ],
+    "source": "Lossless crop of original PNG design board, native pixels"
+  },
+  "mirror-square": {
+    "file": "mirror-square.png",
+    "pixels": [
+      430,
+      643
+    ],
+    "source": "Lossless crop of original PNG design board, native pixels"
+  },
+  "mirror-table": {
+    "file": "mirror-table.png",
+    "pixels": [
+      430,
+      643
+    ],
+    "source": "Lossless crop of original PNG design board, native pixels"
+  },
+  "dress-alt1": {
+    "file": "dress-alt1.png",
+    "pixels": [
+      511,
+      683
+    ],
+    "source": "Lossless crop of original PNG design board, native pixels"
+  },
+  "dress-alt5": {
+    "file": "dress-alt5.png",
+    "pixels": [
+      511,
+      683
+    ],
+    "source": "Lossless crop of original PNG design board, native pixels"
+  },
+  "work-3": {
+    "file": "work-3.png",
+    "pixels": [
+      1160,
+      922
+    ],
+    "source": "Original composed artwork, PDF 7, rendered losslessly"
+  },
+  "work-4": {
+    "file": "work-4.png",
+    "pixels": [
+      1160,
+      922
+    ],
+    "source": "Original composed artwork, PDF 7, rendered losslessly"
+  },
+  "work-5": {
+    "file": "work-5.png",
+    "pixels": [
+      1160,
+      922
+    ],
+    "source": "Original composed artwork, PDF 7, rendered losslessly"
+  },
+  "work-6": {
+    "file": "work-6.png",
+    "pixels": [
+      1160,
+      922
+    ],
+    "source": "Original composed artwork, PDF 7, rendered losslessly"
+  },
+  "work-7": {
+    "file": "work-7.png",
+    "pixels": [
+      1160,
+      922
+    ],
+    "source": "Original composed artwork, PDF 7, rendered losslessly"
+  },
+  "work-8": {
+    "file": "work-8.png",
+    "pixels": [
+      1160,
+      922
+    ],
+    "source": "Original composed artwork, PDF 7, rendered losslessly"
+  },
+  "mirror-array": {
+    "file": "mirror-array.png",
+    "pixels": [
+      3160,
+      1120
+    ],
+    "source": "Original composed artwork, PDF 8, rendered losslessly"
+  },
+  "mirror-object-1": {
+    "file": "mirror-object-1.png",
+    "pixels": [
+      1278,
+      2394
+    ],
+    "source": "Original embedded image, PDF 8, object 350 (alpha restored)"
+  },
+  "mirror-object-2": {
+    "file": "mirror-object-2.png",
+    "pixels": [
+      1532,
+      3018
+    ],
+    "source": "Original embedded image, PDF 8, object 366 (alpha restored)"
+  },
+  "mirror-object-3": {
+    "file": "mirror-object-3.png",
+    "pixels": [
+      1359,
+      2026
+    ],
+    "source": "Original embedded image, PDF 8, object 382 (alpha restored)"
+  },
+  "mirror-object-4": {
+    "file": "mirror-object-4.png",
+    "pixels": [
+      2622,
+      3172
+    ],
+    "source": "Original embedded image, PDF 8, object 342 (alpha restored)"
+  },
+  "mirror-object-5": {
+    "file": "mirror-object-5.png",
+    "pixels": [
+      831,
+      1856
+    ],
+    "source": "Original embedded image, PDF 8, object 374 (alpha restored)"
+  },
+  "mirror-object-6": {
+    "file": "mirror-object-6.png",
+    "pixels": [
+      2161,
+      2489
+    ],
+    "source": "Original embedded image, PDF 8, object 358 (alpha restored)"
+  }
+}
